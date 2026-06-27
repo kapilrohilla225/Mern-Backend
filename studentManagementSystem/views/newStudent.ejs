@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Add Student</h1>
+
+    <form action="/students" method="POST">
+
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Enter Name" required>
+
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age" placeholder="Enter Age" required>
+
+        <label for="course">Course</label>
+        <input type="text" name="course" id="course" placeholder="Enter Course" required>
+
+        <label for="marks">Marks</label>
+        <input type="number" name="marks" id="marks" placeholder="Enter Marks" required>
+
+        <label for="status">Status</label>
+        <select name="status" id="status">
+            <option value="Active">Active</option>
+            <option value="Inactive">Inactive</option>
+        </select>
+
+        <button type="submit">Add Student</button>
+    </form>
+</div>
+</body>
+</html>

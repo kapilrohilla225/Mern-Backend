@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Users</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>All Users</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>S.No.</th>
+                <th>id</th>
+                <th>Email</th>
+                <th>Username</th>
+            </tr>
+        </thead>
+        <tbody>
+           <% for(let [index,res] of result.entries()) { %>
+            <tr>
+                <td><%= index+1 %></td>
+                <td><%= res.id%></td>
+                <td><%= res.email%></td>
+                <td><%= res.username%></td>
+               <td> <form action="/user/<%= res.id %>/edit">
+                <button>Edit Username</button>
+               </form></td>
+               <td> <form action="/user/<%= res.id %>/delete">
+                <button>Delete User</button>
+               </form></td>
+            </tr>
+        </tbody>X
+        <% } %>
+    </table>
+</body>
+</html>

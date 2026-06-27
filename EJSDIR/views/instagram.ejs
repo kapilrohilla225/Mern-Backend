@@ -1,0 +1,16 @@
+<%- include("includes/head.ejs") %>
+<body>
+    <h2>This Page belongs to <%= data.name %></h2>
+    <button>Follow</button>
+    <button>Message</button>
+    <p>Follower : <%= data.followers %></p>
+    <p>Following : <%= data.following %></p>
+    <% for(let post of data.posts){ %>
+        <img src="<%= post.image %>" alt="imgId">
+        <p>Likes : <%= post.likes %></p>
+        <p>Comments : <%= post.comments %></p>
+    <% } %>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

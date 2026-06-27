@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Student</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h2 style="text-align: center;margin-top: 10px;">Student Details</h2> <br>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Marks</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><%= student.name%></td>
+                <td><%= student.age%></td>
+                <td><%= student.course%></td>
+                <td><%= student.marks%></td>
+                <td><%= student.status%></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

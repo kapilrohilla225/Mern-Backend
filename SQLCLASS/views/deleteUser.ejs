@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Password</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <form action="/user/<%= user.id %>/delete?_method=DELETE" method="POST">
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter your password">
+        <button type="submit">Delete</button>
+    </form>
+</body>
+</html>

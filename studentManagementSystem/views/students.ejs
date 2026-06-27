@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Students</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>List Of Students</h1>
+    <a href="http://localhost:3000/students/new">Add Student</a> <hr>
+        <table>
+            <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Marks</th>
+                <th>Status</th>
+                <th>View</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </tr>
+            </thead>
+    <% for(student of students) { %>
+        <tbody>
+            <tr>
+                <td><%=student.id %></td>
+                <td><%=student.name %></td>
+                <td><%=student.age %></td>
+                <td><%=student.course %></td>
+                <td><%=student.marks %></td>
+                <td><%=student.status %></td>
+                <td><a href="http://localhost:3000/students/<%= student.id %>">View</a></td>
+                <td><a href="http://localhost:3000/students/<%= student.id %>/edit">Edit</a></td>
+                <td>
+                    <form action="/students/<%=student.id%>?_method=DELETE" method="post">
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        <% } %>
+        </tbody>
+    </table>
+</body>
+</html>

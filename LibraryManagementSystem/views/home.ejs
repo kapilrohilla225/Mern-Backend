@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Books</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>All Books</h1>
+    <table>
+        <thead>
+            <th>Id</th>
+            <th>Tittle</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Published-Year</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </thead>
+        <% for (res of result) {%>
+        <tbody>    
+            <td><%= res.id%></td>
+            <td><%= res.title%></td>
+            <td><%= res.author%></td>
+            <td><%= res.category%></td>
+            <td><%= res.price%></td>
+            <td><%= res.quantity%></td>
+            <td><%= res.published_year%></td>
+            <td><form action="/books/<%= res.id %>/edit">
+                <button type="submit">edit</button>
+            </form></td>
+            <td><form action="/books/<%= res.id %>?_method=DELETE" method="post">
+                <button type="submit">Delete</button>
+            </form></td>      
+        </tbody>
+        <% } %>
+    </table>
+</body>
+</html>
